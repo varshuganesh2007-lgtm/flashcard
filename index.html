@@ -1,0 +1,295 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlashLearn | Smart Flashcard App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <span class="logo-icon">📚</span>
+        <h2>Flash<span>card</span></h2>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#study">Study</a>
+        <a href="#manage">Manage Cards</a>
+    </nav>
+
+    <a href="#study" class="nav-btn">Start Learning →</a>
+</header>
+
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span class="tag">✨ SMART LEARNING PLATFORM</span>
+
+        <h1>Make Learning<br>
+            <span>Simple & Fun!</span>
+        </h1>
+
+        <p>
+            Discover a smarter way to study with interactive flashcards.
+            Create questions, explore answers and improve your knowledge
+            every single day.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#study" class="primary-btn">Start Studying →</a>
+            <a href="#dashboard" class="secondary-btn">Explore Dashboard</a>
+        </div>
+
+        <div class="hero-note">
+            ⭐ Learn at your own pace • Practice every day
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="floating-card card-one">
+            <span>💡</span>
+            <h3>Learn Better</h3>
+            <p>One card at a time</p>
+        </div>
+
+        <div class="floating-card card-two">
+            <span>🎯</span>
+            <h3>Stay Focused</h3>
+            <p>Reach your goals</p>
+        </div>
+
+        <div class="book-emoji">📖</div>
+    </div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+<section class="dashboard" id="dashboard">
+
+    <div class="section-heading">
+        <span>YOUR LEARNING SPACE</span>
+        <h2>Welcome Back, Learner! 👋</h2>
+        <p>Track your learning journey and keep improving.</p>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <div class="stat-icon blue">📚</div>
+            <h2 id="totalCards">4</h2>
+            <p>Total Flashcards</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon purple">👁️</div>
+            <h2 id="studiedCards">0</h2>
+            <p>Viewed Cards</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon orange">📈</div>
+            <h2 id="progressPercent">0%</h2>
+            <p>Learning Progress</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STUDY SECTION -->
+<section class="study-section" id="study">
+
+    <div class="section-heading">
+        <span>LET'S PRACTICE</span>
+        <h2>Study Flashcards ✨</h2>
+        <p>Test your knowledge and discover new things.</p>
+    </div>
+
+    <div class="study-container">
+
+        <div class="study-top">
+            <h3>My Flashcards</h3>
+            <span id="cardNumber">1 / 4</span>
+        </div>
+
+        <div class="search-wrapper">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search your questions..."
+            >
+        </div>
+
+        <div class="progress-bg">
+            <div id="progressBar"></div>
+        </div>
+
+        <!-- FLASHCARD -->
+        <div class="flashcard" id="flashcard">
+
+            <div class="card-decoration">✦</div>
+
+            <span id="cardLabel">QUESTION</span>
+
+            <h2 id="cardContent">What is HTML?</h2>
+
+            <p id="cardAnswer" class="hidden">
+                HTML stands for HyperText Markup Language.
+            </p>
+
+            <div class="card-bottom">
+                <span>📖 FlashLearn Study Card</span>
+                <span>✦</span>
+            </div>
+
+        </div>
+
+        <div class="answer-button">
+            <button id="showAnswer" class="show-btn">
+                👁 Show Answer
+            </button>
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn">← Previous</button>
+            <button id="nextBtn">Next →</button>
+        </div>
+
+        <button id="shuffleBtn" class="shuffle-btn">
+            🔀 Shuffle Flashcards
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- MANAGE CARDS -->
+<section class="manage-section" id="manage">
+
+    <div class="section-heading">
+        <span>CUSTOMIZE YOUR LEARNING</span>
+        <h2>Manage Your Flashcards 📝</h2>
+        <p>Create your own questions and build your knowledge.</p>
+    </div>
+
+    <div class="manage-container">
+
+        <div class="manage-info">
+            <span class="manage-icon">💡</span>
+            <h2>Create Your Own<br>Learning Cards</h2>
+
+            <p>
+                Add your favourite questions and answers.
+                Edit your cards whenever you need and
+                organize your personal learning space.
+            </p>
+
+            <div class="manage-feature">
+                <span>✓</span> Create unlimited flashcards
+            </div>
+
+            <div class="manage-feature">
+                <span>✓</span> Edit your existing cards
+            </div>
+
+            <div class="manage-feature">
+                <span>✓</span> Remove unwanted cards
+            </div>
+        </div>
+
+        <div class="manage-form">
+
+            <h2>Card Details</h2>
+
+            <label for="questionInput">Your Question</label>
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Example: What is Python?"
+            >
+
+            <label for="answerInput">Your Answer</label>
+
+            <textarea
+                id="answerInput"
+                placeholder="Write your answer here..."
+            ></textarea>
+
+            <div class="form-buttons">
+                <button id="addBtn">＋ Add Card</button>
+                <button id="editBtn">✏ Update Card</button>
+                <button id="cancelBtn">Cancel</button>
+            </div>
+
+            <button id="deleteBtn" class="delete-btn">
+                🗑 Delete Current Card
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>📚 FlashLearn</h2>
+            <p>
+                Making learning easier, smarter and more enjoyable
+                through interactive flashcards.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#study">Study Cards</a>
+            <a href="#manage">Manage Cards</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Learning Goals</h3>
+            <p>✨ Learn Something New</p>
+            <p>📖 Practice Daily</p>
+            <p>🎯 Achieve Your Goals</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 FlashLearn | CodeAlpha Internship Project</p>
+        <p>Learn • Practice • Grow ❤️</p>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
